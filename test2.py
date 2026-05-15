@@ -1,1 +1,1 @@
-print("this is test2.py")
+print("hello test2.py")
